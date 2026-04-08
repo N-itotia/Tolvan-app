@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Tolvan</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: rgba(255,255,255,0.08);
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #6c63ff;
+      --radius: 12px;
+      font-size: 16px;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f5f7;
+        --surface: #ffffff;
+        --border: rgba(0,0,0,0.08);
+        --text: #1d1d1f;
+        --muted: #6e6e73;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header { margin-bottom: 3rem; }
+    .wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 2rem;
+      text-decoration: none;
+    }
+    .wordmark-icon {
+      width: 36px; height: 36px;
+      background: var(--accent);
+      border-radius: 9px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .wordmark-name {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 0.4rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    p { margin-bottom: 0.75rem; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      padding-left: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: rgba(108,99,255,0.15);
+      color: var(--accent);
+      border-radius: 6px;
+      padding: 0.15rem 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    footer {
+      margin-top: 3rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="wordmark" href="/">
+        <div class="wordmark-icon">🖼</div>
+        <span class="wordmark-name">Tolvan</span>
+      </a>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Effective date: April 8, 2026 &nbsp;·&nbsp; Last updated: April 8, 2026</p>
+    </header>
+
+    <div class="badge">Plain-language summary</div>
+
+    <div class="card">
+      <h2>Overview</h2>
+      <p>Tolvan is a wallpaper browser for <a href="https://wallhaven.cc" target="_blank" rel="noopener">Wallhaven</a>. Your privacy matters. Here is what you need to know in plain language:</p>
+      <ul>
+        <li>We do not create accounts or store personal information on our servers.</li>
+        <li>Your optional Wallhaven API key is stored only on your device.</li>
+        <li>The free version shows ads served by Google AdMob, which may collect advertising identifiers — you are asked for permission first via Apple's App Tracking Transparency prompt.</li>
+        <li>We do not sell your data to anyone.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Information We Collect</h2>
+      <p><strong>We do not collect any personal information ourselves.</strong> Tolvan does not have a backend server, user accounts, or analytics of its own.</p>
+      <p>The only data stored by the app lives on your device:</p>
+      <ul>
+        <li><strong>Wallhaven API key</strong> — if you choose to connect a Wallhaven account, your API key is saved to your device using Apple's UserDefaults. It is never transmitted to us.</li>
+        <li><strong>Local Favorites</strong> — wallpapers you save are stored locally on your device using Core Data.</li>
+        <li><strong>App preferences</strong> — theme, feed selection, and filter settings are stored locally.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Third-Party Services</h2>
+      <p><strong>Wallhaven API</strong> — When you browse wallpapers, the app fetches content from <a href="https://wallhaven.cc" target="_blank" rel="noopener">wallhaven.cc</a>. Your searches and requests are sent to Wallhaven's servers. Please review <a href="https://wallhaven.cc/privacy" target="_blank" rel="noopener">Wallhaven's Privacy Policy</a>.</p>
+      <p><strong>Google AdMob</strong> — The free version of Tolvan displays ads provided by Google AdMob. AdMob may collect and use advertising identifiers (IDFA) to serve relevant ads. Before AdMob is initialised, Tolvan requests your permission through Apple's App Tracking Transparency (ATT) framework. If you decline, only non-personalised ads are shown. You can manage your ad preferences at any time in <em>Settings &rsaquo; Privacy &amp; Security &rsaquo; Tracking</em> on your device. For more information, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+      <p><strong>Apple App Store</strong> — Purchases and subscription management are handled entirely by Apple. We do not process or store payment information. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Advertising &amp; Tracking</h2>
+      <p>The free tier of Tolvan uses Google AdMob to display banner advertisements. AdMob may use your device's advertising identifier (IDFA) to show personalised ads, subject to your consent via the ATT prompt shown at first launch.</p>
+      <p>Tolvan Pro subscribers do not see ads. Once you subscribe to Pro, AdMob is not initialised and no advertising identifiers are used.</p>
+    </div>
+
+    <div class="card">
+      <h2>Data Retention &amp; Deletion</h2>
+      <p>Because we do not collect personal data on our servers, there is nothing for us to delete. All data (favorites, preferences, API key) lives on your device and is removed when you delete the app.</p>
+    </div>
+
+    <div class="card">
+      <h2>Children's Privacy</h2>
+      <p>Tolvan is not directed at children under 13. We do not knowingly collect personal information from children. The app only shows safe-for-work content (Wallhaven purity filter is locked to SFW).</p>
+    </div>
+
+    <div class="card">
+      <h2>Changes to This Policy</h2>
+      <p>If we make material changes to this policy we will update the "Last updated" date above. Continued use of the app after changes constitutes acceptance of the revised policy.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>If you have any questions about this privacy policy, please reach out:</p>
+      <p><a href="mailto:privacy@tolvanapp.com">privacy@tolvanapp.com</a></p>
+    </div>
+
+    <footer>
+      &copy; 2026 Tolvan &nbsp;·&nbsp; <a href="/">tolvanapp.com</a>
+    </footer>
+  </div>
+</body>
+</html>

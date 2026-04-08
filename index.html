@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tolvan – Wallpaper Browser for Wallhaven</title>
+  <meta name="description" content="Tolvan is a clean, beautiful wallpaper browser for Wallhaven on iOS." />
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: rgba(255,255,255,0.08);
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #6c63ff;
+      --radius: 12px;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f5f7;
+        --surface: #ffffff;
+        --border: rgba(0,0,0,0.08);
+        --text: #1d1d1f;
+        --muted: #6e6e73;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .icon {
+      font-size: 72px;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -1px;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 420px;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+    .links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 10px;
+      padding: 0.65rem 1.4rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn:hover { text-decoration: none; opacity: 0.9; }
+    footer {
+      position: fixed;
+      bottom: 1.5rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="icon">🖼</div>
+  <h1>Tolvan</h1>
+  <p>A clean, beautiful wallpaper browser for Wallhaven — available on iPhone.</p>
+  <div class="links">
+    <a class="btn" href="https://apps.apple.com/app/id1234567890" target="_blank" rel="noopener">Download on the App Store</a>
+    <a href="/privacy.html">Privacy Policy</a>
+  </div>
+  <footer>&copy; 2026 Tolvan &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a></footer>
+</body>
+</html>
